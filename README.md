@@ -1,15 +1,15 @@
-# plenteon
+# Plenteon
 Plenteon is a website for visualization, simulation, and serious gaming with public datasets
 
 ## Installation
 
-```powershell
+### Windows
+```bash
 winget install --id=astral-sh.uv -e
 uv sync
 ```
 
 ## Execution
-
-```powershell
+```bash
 uv run plenteon-dev
 ```
