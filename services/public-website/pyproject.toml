@@ -12,6 +12,12 @@ dependencies = [
     "uvicorn[standard]>=0.54.0",
 ]
 
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.0",
+    "pytest>=9.0.2",
+]
+
 # services/public-website/pyproject.toml
 [project.scripts]
 plenteon-dev = "public_website:serve_dev"
