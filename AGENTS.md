@@ -9,6 +9,7 @@
 - Use pytest for tests. Keep unit tests in a `tests/` directory within the relevant service or package, with the test directory and file structure mirroring the service or package source structure.
 - Group related tests in test classes where practical; a module is acceptable for tests that do not benefit from a class.
 - Define fixtures inside test classes and use fixtures instead of factory methods. Use parametrization when it fits.
+- Use the pytest-mock `mocker` fixture instead of the `unittest.mock` module or pytest's `monkeypatch` fixture.
 - Keep the number of tests focused: cover happy paths, sensible input variations, and applicable exceptions or warnings.
 - Order test classes to match the classes under test. Within each class, order test methods to match the methods under test; group each method's happy-path, exception, and warning tests together, in that order.
 
