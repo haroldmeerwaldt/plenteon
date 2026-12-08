@@ -16,3 +16,7 @@
 ## Dependencies and style
 - Update dependency declarations in the relevant `pyproject.toml` and keep `uv.lock` in sync through `uv`.
 - Follow existing Python style: four-space indentation, type annotations, and focused changes.
+
+## Changelog and merge requests
+- Include a changelog entry for each merge request, focused on user-facing functionality when applicable and otherwise a concise summary.
+- Summarize the complete set of changes relative to `main` in merge request summaries, as a separate Markdown code block for easy copying.

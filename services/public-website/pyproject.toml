@@ -14,7 +14,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "httpx2>=2.18.0",
+    "httpx2>=2.18.0",  # required by TestClient for endpoint tests.
 ]
 
 # services/public-website/pyproject.toml
