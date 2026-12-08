@@ -1,6 +1,5 @@
 import pytest
 from fastapi.testclient import TestClient
-
 from public_website.main import app
 
 
