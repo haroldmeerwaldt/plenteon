@@ -31,3 +31,18 @@ OpenStreetMap. The button and map require JavaScript and an internet connection.
 No JavaScript runtime or build step is needed on the server. Review the
 [OpenStreetMap tile usage policy](https://operations.osmfoundation.org/policies/tiles/)
 and choose an appropriate tile provider before production deployment.
+
+## Testing
+
+Install the test dependencies and Chromium, then run the test suite:
+
+```bash
+uv sync --all-packages --all-groups
+uv run --all-packages playwright install chromium
+uv run --all-packages pytest
+```
+
+The browser tests load React and Leaflet from their configured CDNs. They are
+skipped if a request encounters a network error during page loading; HTTP errors
+and frontend failures still fail the tests. Map tile requests are blocked during
+the tests.
