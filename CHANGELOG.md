@@ -1,5 +1,9 @@
 # Changelog
 
+### Add an interactive homepage
+- Replaced the root JSON response with a homepage featuring a click counter and an interactive OpenStreetMap map.
+- Served the frontend as static assets while retaining the health endpoint.
+
 ### Add continuous integration [(#4)](https://github.com/haroldmeerwaldt/plenteon/pull/4)
 - Added CI jobs for pytest, ty, Ruff linting, and Ruff formatting.
 

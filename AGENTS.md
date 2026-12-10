@@ -18,5 +18,5 @@
 - Follow existing Python style: four-space indentation, type annotations, and focused changes.
 
 ## Changelog and merge requests
-- Include a changelog entry for each merge request, focused on user-facing functionality when applicable and otherwise a concise summary.
+- Include a changelog entry for each merge request, but only when requested, not at each modification of the code; focus on user-facing functionality when applicable and otherwise a concise summary.
 - Summarize the complete set of changes relative to `main` in merge request summaries, as a separate Markdown code block for easy copying.
