@@ -1,6 +1,6 @@
 # Changelog
 
-### Add an interactive homepage
+### Add an interactive homepage [(#6)](https://github.com/haroldmeerwaldt/plenteon/pull/6)
 - Replaced the root JSON response with a homepage featuring a click counter and an interactive OpenStreetMap map.
 - Served the frontend as static assets while retaining the health endpoint.
 
