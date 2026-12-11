@@ -16,6 +16,8 @@
 ## Dependencies and style
 - Update dependency declarations in the relevant `pyproject.toml` and keep `uv.lock` in sync through `uv`.
 - Follow existing Python style: four-space indentation, type annotations, and focused changes.
+- Prefer `provided_value or default_value` when using a default for an optional value.
+- For values initialized lazily, prefer a property that performs the one-time initialization on first access.
 
 ## Changelog and merge requests
 - Include a changelog entry for each merge request, but only when requested, not at each modification of the code; focus on user-facing functionality when applicable and otherwise a concise summary.

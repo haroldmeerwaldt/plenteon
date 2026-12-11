@@ -4,6 +4,7 @@ version = "0.0.1"
 requires-python = ">=3.15"
 dependencies = [
     "public-website",
+    "statistics-client",
 ]
 
 [dependency-groups]
@@ -18,9 +19,11 @@ dev = [
 
 [tool.uv.sources]
 public-website = { workspace = true }
+statistics-client = { workspace = true }
 
 [tool.uv.workspace]
 members = [
+    "packages/statistics-client",
     "services/public-website",
 ]
 
