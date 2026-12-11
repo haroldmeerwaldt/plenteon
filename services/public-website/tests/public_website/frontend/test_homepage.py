@@ -35,9 +35,7 @@ class TestHomepage:
             page.on("response", record_http_error)
             page.goto("http://testserver/")
             if http_errors:
-                pytest.fail(
-                    f"HTTP errors: {http_errors}; network errors: {failed_requests}"
-                )
+                pytest.fail(f"HTTP errors: {http_errors}; network errors: {failed_requests}")
             if failed_requests:
                 pytest.skip(f"Network errors: {failed_requests}")
             yield page

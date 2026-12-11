@@ -23,9 +23,7 @@ class TestRoutes:
             ("/static/components/map.js", "javascript"),
         ],
     )
-    def test_static_files(
-        self, client: TestClient, path: str, content_type: str
-    ) -> None:
+    def test_static_files(self, client: TestClient, path: str, content_type: str) -> None:
         response = client.get(path)
 
         assert response.status_code == 200
