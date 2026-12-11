@@ -13,7 +13,8 @@ jobs:
       - uses: astral-sh/setup-uv@v10.4.2
       - uses: actions/setup-python@v7.1.0
       - run: uv sync --all-packages --all-groups --locked
-      - run: uv run --locked pytest
+      - run: uv run --locked --all-packages playwright install --with-deps chromium
+      - run: uv run --locked --all-packages pytest
 
   ty:
     runs-on: ubuntu-latest
