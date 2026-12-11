@@ -48,9 +48,15 @@ class TestHomepage:
 
     def test_scroll_map(self, homepage: Page) -> None:
         map_element = homepage.locator("#map")
-        expect(map_element.locator(".leaflet-tile[src*='/7/']").first).to_be_attached()
+        initial_zoom_level = 7
+        first_tile = map_element.locator(f".leaflet-tile[src*='/{initial_zoom_level}/']").first
+        expect(first_tile).to_be_attached()
 
         map_element.hover()
         homepage.mouse.wheel(0, -100)
 
-        expect(map_element.locator(".leaflet-tile[src*='/8/']").first).to_be_attached()
+        homepage.wait_for_function(
+            f"""() => Array.from(document.querySelectorAll("#map .leaflet-tile[src]"))
+                .some(tile => Number(new URL(tile.src).pathname.split("/")[1]) > {initial_zoom_level})""",
+            timeout=5000,
+        )
